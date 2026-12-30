@@ -4,8 +4,8 @@
 
 **技术组成：HTML5 + CSS3 + 原生 JavaScript，零框架、零依赖、零构建。**
 
-- 线上地址：<https://minhex007.github.io/PoetryYouth/>
-- 源码仓库：<https://github.com/MinHex007/PoetryYouth>
+- 线上地址：<https://minehex007.github.io/PoetryYouth/>
+- 源码仓库：<https://github.com/MineHex007/PoetryYouth>
 
 ---
 
