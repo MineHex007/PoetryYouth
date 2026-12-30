@@ -4,8 +4,8 @@
 
 **技术组成：HTML5 + CSS3 + 原生 JavaScript，零框架、零依赖、零构建。**
 
-- 线上地址：<https://minecraft86837.github.io/PoetryYouth/>
-- 源码仓库：<https://github.com/Minecraft86837/PoetryYouth>
+- 线上地址：<https://minhex007.github.io/PoetryYouth/>
+- 源码仓库：<https://github.com/MinHex007/PoetryYouth>
 
 ---
 
@@ -195,7 +195,7 @@ ES Module 在 `file://` 下同样会被 CORS 拦（模块脚本要走跨源检�
 本项目采用 **GNU General Public License v3.0（GPL-3.0）**，全文见 [LICENSE](LICENSE)。
 
 ```
-Copyright (C) 2026 Minecraft86837
+Copyright (C) 2026 MineHex007
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
